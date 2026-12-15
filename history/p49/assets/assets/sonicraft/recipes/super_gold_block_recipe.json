@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gold_block",
+      "data": 0
+    },
+    "b": {
+      "item": "sonicraft:master_emerald_shard",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "sonicraft:super_gold_block",
+    "count": 8,
+    "data": 0
+  }
+}

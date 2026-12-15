@@ -1,0 +1,26 @@
+assets/sonicraft/loot_tables/chests/angel_island_loot.json
+assets/sonicraft/loot_tables/mobius_loot.json
+PASS 29 biomes, 7 buildings, garden and trader marker, 8 switches, 2 loot pools
+PASS market assets, model, translations, advancement and hooks
+PASS island roots, lava pool, 109 lines per language, WarpDrive, portal, flight and speech hooks
+PASS 53 added actor definitions, models, textures, animation bones, languages, 7 boss bindings and rescue hook
+PASS 36 site roots and 56 features, biome references, palettes, new structure bounds
+PASS catalog, music, 180 localized replies, clapper states, labyrinth shaft, Seaside, van and popcorn markers, flight and trade
+PASS 139 entity bindings, model hierarchy and skins, 10 recipes, five village plans, wooden door pairs, trade and child hooks
+PASS 1376 RU/EN block labels
+PASS Inky loot cap, Mobius sites, capsule, merchant and sled clearance, Mega Mack, miner mesh, cabinet assets and hooks
+PASS pawn and Eggrobo bindings, sound, 36 projectile models/sprites, animation bounds and 16 Chao skins
+PASS capsule handler on test doubles: 3 packaged NBT layouts x click/landing, permissions, client, repeated activation, existing animals and platform preservation
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Verified 1055 methods
+{studiobuilding1=4202, studiobuilding2=3992, studiobuilding3=4050, studiobuilding4=4140}
+{district48_scrap_brain_factory_building_1=5489, district48_scrap_brain_factory_building_2=5464, district48_scrap_brain_factory_building_3=5431}
+PASS one candidate per region across 121 regions
+PASS factory terrain level, steep slope and missing samples
+PASS Shadow conditions, E-series coverage, SWAT restriction
+PASS lift, hover and descent
+PASS: dose, Rad-X, surfacing and shop policy
+PASS: 320 classes; 11163 method/field references; bytecode verified

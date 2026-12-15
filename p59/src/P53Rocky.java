@@ -1,0 +1,51 @@
+package org.sonicraft.backport;
+import net.minecraft.client.model.*;
+import net.minecraft.entity.Entity;
+public final class P53Rocky extends ModelBase {
+ private final ModelRenderer tail,head,armL,armR,bb_main;
+ public P53Rocky(){
+ textureWidth=32; textureHeight=32;
+tail=new ModelRenderer(this);
+tail.setRotationPoint(0f,23.25f,2.5f);
+ModelRenderer tail2=new ModelRenderer(this);
+tail.addChild(tail2);
+tail2.setTextureOffset(19,0);
+tail2.addBox(-1.5f,0f,-0.5f,3,0,3,0f);
+tail2.setRotationPoint(0f,0f,0f);
+tail2.rotateAngleX=0.5672f;
+tail2.rotateAngleY=0f;
+tail2.rotateAngleZ=0f;
+head=new ModelRenderer(this);
+head.setTextureOffset(0,0);
+head.addBox(-2.5f,-4.625f,-2.5f,5,5,5,-0.25f);
+head.setRotationPoint(0f,21.875f,0f);
+ModelRenderer nose=new ModelRenderer(this);
+head.addChild(nose);
+nose.setRotationPoint(-1.0f,2.125f,-6.0f);
+nose.rotateAngleX=0f;
+nose.rotateAngleY=3.1416f;
+nose.rotateAngleZ=0f;
+armL=new ModelRenderer(this);
+armL.setTextureOffset(15,0);
+armL.addBox(0f,-0.5f,-0.5f,2,1,1,0f);
+armL.setRotationPoint(1.5f,22.5f,0f);
+armR=new ModelRenderer(this);
+armR.setTextureOffset(15,0);
+armR.addBox(-2.0f,-0.5f,-0.5f,2,1,1,0f);
+armR.setRotationPoint(-1.5f,22.5f,0f);
+bb_main=new ModelRenderer(this);
+bb_main.setTextureOffset(0,11);
+bb_main.addBox(-1.5f,-2.0f,-1.0f,3,2,2,0f);
+bb_main.setTextureOffset(0,16);
+bb_main.addBox(-1.5f,-1.75f,0.75f,3,2,2,-0.25f);
+bb_main.setRotationPoint(0f,24.0f,0f);
+ } public void render(Entity e,float a,float b,float t,float yaw,float pitch,float scale){
+tail.render(scale);
+head.rotateAngleY=yaw*.017453292f;
+head.render(scale);
+armL.rotateAngleX=(float)Math.cos(a*.66)*b;
+armL.render(scale);
+armR.rotateAngleX=-(float)Math.cos(a*.66)*b;
+armR.render(scale);
+bb_main.render(scale);
+}}

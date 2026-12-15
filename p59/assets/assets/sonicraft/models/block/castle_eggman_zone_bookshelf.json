@@ -1,0 +1,1 @@
+{"parent": "block/cube", "textures": {"down": "sonicraft:blocks/srb2_25", "up": "sonicraft:blocks/srb2_25", "north": "sonicraft:blocks/srb2_26", "east": "sonicraft:blocks/srb2_26", "south": "sonicraft:blocks/srb2_26", "west": "sonicraft:blocks/srb2_26", "particle": "sonicraft:blocks/srb2_25"}}

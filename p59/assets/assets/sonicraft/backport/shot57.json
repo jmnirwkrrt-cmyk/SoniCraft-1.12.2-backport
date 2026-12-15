@@ -1,0 +1,23 @@
+{
+  "badnik_blaster_controller_projectile": "badnik_bullet",
+  "ball_hog_bomb_projectile": "ball_hog_bomb",
+  "booster_engine_projectile": "wingtail_fireball",
+  "canister_film_reel_projectile": "canister_film_reel",
+  "crabmeat_bullet_projectile": "crabmeat_bullet",
+  "cyclone_turret_projectile": "badnik_bullet",
+  "death_egg_robot_projectile_projectile": "spikes",
+  "egg_crusher_bulb_energy_orb_projectile": "scrap_brain_bulb_energy_orb",
+  "egg_gun_projectile": "badnik_bullet",
+  "egg_poison_projectile": "mega_mack_ball",
+  "eggrobo_gun_projectile": "eggrobo_bullet",
+  "infinite_blaster_controller_projectile": "infinite_bullet",
+  "item_capsule_blaster_projectile": "item_capsule_blaster_projectile",
+  "labyrinth_gargoyle_fireball_projectile": "labyrinth_gargoyle_fireball",
+  "mecha_sonic_projectiles_projectile": "mecha_sonic_projectile",
+  "mephiles_projectile_projectile": "mephiles_projectile",
+  "metal_overlord_fire_projectile": "fireball",
+  "omega_bullet_projectile": "omega_bullet",
+  "rexon_bullet_projectile": "rexon_bullet",
+  "scepter_of_darkness_projectile": "scepter_of_darkness",
+  "egg_crusher_bulb_energy_orb_entity": "scrap_brain_bulb_energy_orb"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "a ",
+    " b"
+  ],
+  "key": {
+    "a": {
+      "item": "sonicraft:master_emerald_shard",
+      "data": 0
+    },
+    "b": {
+      "item": "minecraft:flint",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "sonicraft:angel_island",
+    "count": 1,
+    "data": 0
+  }
+}

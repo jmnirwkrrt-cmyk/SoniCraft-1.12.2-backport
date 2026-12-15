@@ -1,0 +1,257 @@
+original	category	same_id	boss_bar	match
+tails_flying	CREATURE	1	0	P55 · Friend · Modeltails_flying
+flicky	CREATURE	1	0	Совпадает ID
+cucky	CREATURE	1	0	Совпадает ID
+pecky	CREATURE	1	0	Совпадает ID
+picky	AMBIENT	1	0	Совпадает ID
+pocky	CREATURE	1	0	Совпадает ID
+ricky	CREATURE	1	0	Совпадает ID
+rocky	CREATURE	1	0	Совпадает ID
+eggman_boss	MONSTER	1	1	Класс P53, адаптированный бой
+caterkiller_head	MONSTER	1	0	P55 · Foe · Modelcaterkillerhead
+caterkiller_body	MONSTER	1	0	P55 · Foe · Modelcaterkillerbody
+cyclone	CREATURE	1	0	P55 · Ride · Modelcyclone_mech
+tails_cyclone	CREATURE	1	0	P55 · Ride · Modelcyclone_mech
+sonic_ball_form	CREATURE	1	0	P55 · Effect · Modelsonic_ball
+super_sonic_ball_form	CREATURE	1	0	P55 · Effect · Modelsonic_ball
+tikal	CREATURE	1	0	Совпадает ID
+hint_orb_entity	CREATURE	1	0	P55 · Device · Modelsonic_ball
+black_market_chao	CREATURE	1	0	Совпадает ID
+air_bubble	MONSTER	1	0	P55 · Effect · служебная логика или общий рендер
+eggman	MONSTER	1	0	Совпадает ID
+death_egg_robot_damaged	MONSTER	1	0	P55 · Effect · Modeldeath_egg_robot_damaged
+magnet_effect	MONSTER	1	0	P55 · Effect · Modelmagnet_effect
+escaping_eggman	MONSTER	1	0	P55 · Effect · Modeleggman
+blast_processing_primed	CREATURE	1	0	P55 · Fuse · Modelblast_processing_primed
+eggman_entity_magnet	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+cpz_metal_sonic_death_trigger	MONSTER	1	0	P55 · Effect · Modelsonic_ball
+popcorn	MONSTER	1	0	Совпадает ID
+camera_entity	MONSTER	1	0	P55 · Device · Modelcamera
+scrap_brain_eggman	MONSTER	1	0	Совпадает ID
+tails_swipe	CREATURE	1	0	P55 · Effect · Modeltails_swipe
+orbinaut	CREATURE	1	0	Совпадает ID
+chopper	WATER_CREATURE	1	0	P55 · Foe · Modelchopper
+cream	CREATURE	1	0	Совпадает ID
+cheese	CREATURE	1	0	P55 · Pet · Modelchao
+cheese_entity_magnet	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+ring_spawner_outline	MONSTER	1	0	P55 · Effect · служебная логика или общий рендер
+ice_bomba	CREATURE	1	0	Совпадает ID
+ice_bomba_no_bomb	CREATURE	1	0	Совпадает ID
+speed_star	MONSTER	1	0	P55 · Ride · Modelspeed_star
+blank_race_car	MONSTER	1	0	P55 · Ride · Modelspeed_star
+royal_chariot	MONSTER	1	0	P55 · Ride · Modelroyal_chariot
+blaze_the_cat	CREATURE	1	0	Совпадает ID
+whirlwind_sport	MONSTER	1	0	P55 · Ride · Modelwhirlwind_sport
+dark_reaper	MONSTER	1	0	P55 · Ride · Modelspeed_star
+pink_cabriolet	MONSTER	1	0	P55 · Ride · Modelpink_cabriolet
+lip_spyder	MONSTER	1	0	P55 · Ride · Modelpink_cabriolet
+land_breaker	MONSTER	1	0	P55 · Ride · Modelland_breaker
+egg_pawn	CREATURE	1	0	Совпадает ID
+orbinaut_mk_ii	CREATURE	1	0	Совпадает ID
+star_pointer	CREATURE	1	0	Совпадает ID
+rhinobot	CREATURE	1	0	Совпадает ID
+eggrobo	CREATURE	1	0	Совпадает ID
+mecha_sonic	MONSTER	1	1	Класс P53, адаптированный бой
+mecha_sonic_ball_form	CREATURE	1	0	P55 · Effect · Modelmecha_sonic_ball
+super_mecha_sonic	MONSTER	1	1	Класс P53, адаптированный бой
+mecha_sonic_ring	MONSTER	1	0	P55 · Effect · Modelmecha_sonic_ring
+flapper	CREATURE	1	0	Совпадает ID
+super_tails	CREATURE	1	0	P55 · Friend · Modelsuper_tails
+super_knuckles	CREATURE	1	0	P55 · Friend · Modelsuper_knuckles
+burning_blaze	CREATURE	1	0	P55 · Friend · Modelburning_blaze
+egg_wrecker_boss	MONSTER	1	1	P55 · Call · Modelegg_wrecker
+egg_drillster_boss	MONSTER	1	1	Класс P53, адаптированный бой
+big_arms_boss	MONSTER	1	1	P55 · Call · Modeleggmobile
+eggmobile	MONSTER	1	0	Совпадает ID
+egg_wrecker	MONSTER	1	0	Совпадает ID
+egg_spiker	MONSTER	1	0	Совпадает ID
+egg_drillster	MONSTER	1	0	P55 · Ride · Modeleggmobile
+big_arms	MONSTER	1	0	Совпадает ID
+clamer	CREATURE	1	0	Совпадает ID
+marble_fireball	MONSTER	1	0	P55 · Shot · Modelfire_ball
+hero_character_spawner	CREATURE	1	0	P55 · Call · служебная логика или общий рендер
+replica_chaos	MONSTER	1	0	Совпадает ID
+sonic	MONSTER	1	0	Совпадает ID
+chaos_zero	MONSTER	1	0	Совпадает ID
+froggy	MONSTER	1	0	Совпадает ID
+big_the_cat	MONSTER	1	0	Совпадает ID
+caterkiller	CREATURE	1	0	Совпадает ID
+buzz_bomber	CREATURE	1	0	Совпадает ID
+splats	CREATURE	1	0	Совпадает ID
+iwamodoki	CREATURE	1	0	Совпадает ID
+roller	CREATURE	1	0	Совпадает ID
+burrobot	CREATURE	1	0	Совпадает ID
+ball_hog	CREATURE	1	0	Совпадает ID
+ball_hog_bomb_entity	CREATURE	1	0	P55 · Fuse · ball_hog_bomb
+sonic_player_model	MONSTER	1	0	P55 · Friend · sonic
+iblis_biter	AMBIENT	1	0	Совпадает ID
+iblis_taker	AMBIENT	1	0	Совпадает ID
+iblis_worm	AMBIENT	1	0	Совпадает ID
+werehog	MONSTER	1	0	P55 · Friend · werehog_sonic
+tails	AMBIENT	1	0	Совпадает ID
+avatar_player	MONSTER	1	0	P55 · Friend · sonic
+vision_target	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+knuckles	CREATURE	1	0	Совпадает ID
+super_sonic	CREATURE	1	0	P55 · Friend · sonic
+hyper_sonic	CREATURE	1	0	P55 · Friend · sonic
+amy_rose	CREATURE	1	0	Совпадает ID
+emerald_power_pickaxe	MONSTER	1	0	P55 · Effect · emerald_power_pickaxe
+omega	MONSTER	1	0	Совпадает ID
+shadow	CREATURE	1	0	Совпадает ID
+mephiles	MONSTER	1	1	Класс P53, адаптированный бой
+mephiles_minion	MONSTER	1	0	Совпадает ID
+mephiles_disguise	MONSTER	1	0	Совпадает ID
+replica_shadow	CREATURE	1	0	Совпадает ID
+silver	MONSTER	1	0	Совпадает ID
+pk_wooden_container	MONSTER	1	0	P55 · Effect · silver_pk_block
+pk_steel_container	MONSTER	1	0	P55 · Effect · silver_pk_block
+pk_explosive_crate	MONSTER	1	0	P55 · Effect · silver_pk_block
+pk_blue_crate	MONSTER	1	0	P55 · Effect · silver_pk_block
+super_shadow	CREATURE	1	0	P55 · Friend · shadow
+badnik_blaster_controller_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+cyclone_turret_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+totem_of_guidance_projectile	MISC	1	0	Совпадает ID
+infinite_blaster_controller_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+egg_gun_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+eggrobo_gun_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+mecha_sonic_projectiles_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+super_flicky_projectile	MISC	1	0	P55 · Shot · Modelsuper_flicky_projectile
+death_egg_robot_projectile_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+clamer_spikeball_projectile	MISC	1	0	Совпадает ID
+ball_hog_bomb_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+iblis_spikeball_projectile	MISC	1	0	P55 · Shot · Modeliblis_minion_projectile
+omega_bullet_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+mephiles_projectile_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+scepter_of_darkness_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+pk_wooden_container_projectile_projectile	MISC	1	0	P55 · Shot · Modelpsychic_block_projectile
+psychic_knife_projectile	MISC	1	0	P55 · Shot · Modelpsychic_knife
+pk_steel_container_projectile_projectile	MISC	1	0	P55 · Shot · Modelpsychic_block_projectile
+pk_explosive_crate_projectile_projectile	MISC	1	0	P55 · Shot · Modelpsychic_block_projectile
+pk_blue_crate_projectile_projectile	MISC	1	0	P55 · Shot · Modelpsychic_block_projectile
+silver_sonic	MONSTER	1	1	Совпадает ID
+silver_sonic_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+death_egg_robot_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+big_arms_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+metal_sonic_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+orca	WATER_CREATURE	1	0	Совпадает ID
+bobsled_entity	MONSTER	1	0	P55 · Ride · bobsled
+omochao_entity	CREATURE	1	0	Совпадает ID
+espio	MONSTER	1	0	Совпадает ID
+shuriken_star_projectile	MISC	1	0	P55 · Shot · Modelshuriken_star
+charmy	MONSTER	1	0	Совпадает ID
+vector	MONSTER	1	0	Совпадает ID
+gum_bubble_trigger	MISC	1	0	P55 · Effect · служебная логика или общий рендер
+neo_metal_sonic	MONSTER	1	1	Класс P53, адаптированный бой
+neo_metal_sonic_transform	MONSTER	1	0	P55 · Call · metal_overlord
+metal_overlord	MONSTER	1	1	Класс P53, адаптированный бой
+metal_slime_block_flying	MONSTER	1	0	P55 · Effect · служебная логика или общий рендер
+metal_overlord_claw_missile_projectile	MISC	1	0	P55 · Shot · Modelmetal_overlord_claw_missile
+metal_overlord_spine_missile_projectile	MISC	1	0	P55 · Shot · Modelmetal_overlord_spine_missile
+metal_overlord_fire_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+metal_overlord_defeated	MONSTER	1	0	P55 · Effect · metal_overlord
+metal_overlord_claw_missile_entity	MONSTER	1	0	P55 · Shot · metal_overlord_claw_missile
+metal_overlord_spine_missile_entity	MONSTER	1	0	P55 · Shot · metal_overlord_spine_missile
+metal_overlord_crystal_cage	MONSTER	1	0	P55 · Effect · metal_overlord_crystal_cage
+gohla	CREATURE	1	0	Совпадает ID
+buzzer	CREATURE	1	0	Совпадает ID
+rexon	MONSTER	1	0	Совпадает ID
+rexon_head	MONSTER	1	0	P55 · Foe · rexon
+coconuts	CREATURE	1	0	Совпадает ID
+badnik_coconut_projectile	MISC	1	0	P55 · Shot · Modelcoconut_projectile
+spiny	CREATURE	1	0	Совпадает ID
+grabber	MONSTER	1	0	Совпадает ID
+grounder	CREATURE	1	0	Совпадает ID
+player_teleporter_point_b_entity	MONSTER	1	0	Совпадает ID
+egg_crusher_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+egg_crusher	MONSTER	1	1	Адаптация с отдельными поршнями
+egg_crusher_piston	MONSTER	1	0	Совпадает ID
+egg_crusher_bulb_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+egg_crusher_bulb_energy_orb_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+egg_crusher_bulb_energy_orb_entity	MONSTER	1	0	P55 · Shot · служебная логика или общий рендер
+newtron_blue	CREATURE	1	0	Совпадает ID
+newtron_green	CREATURE	1	0	Совпадает ID
+rexon_bullet_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+crabmeat	CREATURE	1	0	Совпадает ID
+crabmeat_bullet_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+splats_classic	CREATURE	1	0	Совпадает ID
+motobug	CREATURE	1	0	Совпадает ID
+motobug_pet	CREATURE	1	0	Совпадает ID
+buzz_bomber_pet	CREATURE	1	0	Совпадает ID
+crabmeat_pet	CREATURE	1	0	Совпадает ID
+newtron_pet	CREATURE	1	0	Совпадает ID
+splats_pet	CREATURE	1	0	Совпадает ID
+caterkiller_pet	CREATURE	1	0	Совпадает ID
+batbrain	CREATURE	1	0	Совпадает ID
+spikes_badnik	CREATURE	1	0	Совпадает ID
+orbinaut_unidasu	CREATURE	1	0	P55 · Foe · Modelorbinaut
+jaws_badnik	WATER_CREATURE	1	0	Совпадает ID
+unidasu_spikeball_projectile	MISC	1	0	P55 · Shot · Modelunidasu_projectile
+player_proximity_sensor_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+labyrinth_gargoyle_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+labyrinth_gargoyle_fireball_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+marble_crusher_cylinder_entity	MONSTER	1	0	P55 · Device · marble_crusher_cylinder
+scrap_brain_crusher_cylinder_entity	MONSTER	1	0	P55 · Device · marble_crusher_cylinder
+escher_bird	AMBIENT	1	0	P55 · Pet · escher_creature
+escher_fish	AMBIENT	1	0	P55 · Pet · escher_creature
+bomb_badnik	CREATURE	1	0	Совпадает ID
+octus	CREATURE	1	0	Совпадает ID
+aquis	CREATURE	1	0	Совпадает ID
+mirage_saloon_bar_stool_seat	MONSTER	1	0	P55 · Ride · Modelmirage_saloon_bar_stool_seat
+bumpalo	CREATURE	1	0	Совпадает ID
+roller_mk_ii	CREATURE	1	0	Совпадает ID
+rattlekiller	CREATURE	1	0	Совпадает ID
+crawlton	CREATURE	1	0	Совпадает ID
+flasher	CREATURE	1	0	Совпадает ID
+crawl_badnik	CREATURE	1	0	Совпадает ID
+infinite	MONSTER	1	1	Адаптация infinite_boss
+tubinaut	CREATURE	1	0	Совпадает ID
+hornet_van	MONSTER	1	0	Совпадает ID
+weather_globe_sensor_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+weather_globe_tv_screen_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+eggman_boss_damaged	MONSTER	1	0	P55 · Effect · eggmobile_geckolib
+weather_globe_boss	MONSTER	1	1	P55 · Call · eggmobile_weather_globe
+weather_globe_effect_spawn	MONSTER	1	0	P55 · Effect · служебная логика или общий рендер
+studiopolis_egg_tv_poster_flying	MONSTER	1	0	P55 · Effect · studiopolis_egg_tv_poster_flying
+blue_booster	MONSTER	1	0	P55 · Foe · blue_booster
+item_capsule_blaster_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+studiopolis_tv_antennae_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+mic_drop	CREATURE	1	0	Совпадает ID
+shutterbug	CREATURE	1	0	Совпадает ID
+shutterbug_flash_trigger	MISC	1	0	P55 · Effect · служебная логика или общий рендер
+canister	CREATURE	1	0	Совпадает ID
+canister_film_reel_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+weather_globe_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+weather_globe_rain_cloud	MONSTER	1	0	P55 · Effect · служебная логика или общий рендер
+weather_globe_lightning	MONSTER	1	0	P55 · Effect · weather_globe_lightning
+blue_blobs	MONSTER	1	0	P55 · Foe · blue_blobs
+egg_poison_mega_mack	MONSTER	1	0	P55 · Effect · Modelegg_poison_mega_mack
+egg_poison_boss	MONSTER	1	1	P55 · Call · eggmobile_poison
+egg_poison_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+egg_poison_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+tornado	MONSTER	1	0	Совпадает ID
+wingtail	MONSTER	1	0	Совпадает ID
+booster_engine_projectile	MISC	1	0	P55 · Shot · служебная логика или общий рендер
+egg_spiker_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+eggman_bomb	MONSTER	1	0	P55 · Fuse · egg_spiker_bomb
+star_light_fan_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+death_egg_robot	MONSTER	1	1	Совпадает ID
+death_egg_robot_player	MONSTER	1	0	P55 · Ride · death_egg_robot
+death_egg_robot_bomb	MONSTER	1	0	P55 · Fuse · death_egg_robot_bomb
+air_bubble_spawner_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+chao	MONSTER	1	0	P55 · Pet · Modelchao
+capsule_core_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+rouge	CREATURE	1	0	Совпадает ID
+metal_sonic	MONSTER	1	1	Адаптация metal_sonic_boss
+spinning_chaos_emeralds	MONSTER	1	0	P55 · Effect · chaos_emeralds_super
+spinning_super_emeralds	MONSTER	1	0	P55 · Effect · super_emeralds_hyper
+replica_metal_sonic	MONSTER	1	0	Совпадает ID
+night_carnival_switch_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+egg_pawn_bunny	CREATURE	1	0	Совпадает ID
+battle_flapper	CREATURE	1	0	Совпадает ID
+juggle_saw	CREATURE	1	0	Совпадает ID
+woodrow	CREATURE	1	0	Совпадает ID
+shiversaw_spawnpoint	MONSTER	1	0	P55 · Call · служебная логика или общий рендер
+shiversaw	MONSTER	1	1	Совпадает ID
+asteron_platform	MONSTER	1	0	P55 · Effect · asteron_platform
+press_garden_wood_chipper_entity	MONSTER	1	0	P55 · Device · служебная логика или общий рендер
+woodrow_bomb	MONSTER	1	0	P55 · Fuse · woodrow_bomb

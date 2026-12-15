@@ -1,0 +1,1 @@
+{"parent": "block/cube", "textures": {"down": "sonicraft:blocks/freedomhqwall", "up": "sonicraft:blocks/freedomhqgrasstop", "north": "sonicraft:blocks/freedomhqgrass", "east": "sonicraft:blocks/freedomhqgrass", "south": "sonicraft:blocks/freedomhqgrass", "west": "sonicraft:blocks/freedomhqgrass", "particle": "sonicraft:blocks/freedomhqwall"}}

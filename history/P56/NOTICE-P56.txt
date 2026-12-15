@@ -1,0 +1,21 @@
+SoniCraft Legacy P56 for Forge 1.12.2
+Derived from SoniCraft 1.10.1 by EnderPreston, CC BY-NC 3.0.
+https://creativecommons.org/licenses/by-nc/3.0/
+
+Selected models, animations, textures, block designs and structures adapted from
+InkySonic PLUS 2.3.0 (InkyLilly, MCreator) and InkySonicRP 1.4.0
+(authors field "me, MCreator"). Both input JARs declare AFL-3.0.
+https://opensource.org/license/afl-3-0
+Changes include 1.12 geometry conversion, animation channel cleanup,
+new AI, biome integration and substitution of incompatible blocks.
+These resources remain subject to their own licenses. No endorsement implied.
+Sonic the Hedgehog and associated characters belong to their respective owners.
+P55 further adapts the Hornet Van, the labyrinth entrance, Seaside track,
+popcorn markers and four InkySonic PLUS structures. No TechGuns, Rough Tweaks
+or Minecraft classes are bundled as dependencies.
+
+P55 adapts the user's five RCST designs from mobian_village_tmd.zip
+and the user-supplied Sonic Over Villagers CEM geometry and skins.
+These third-party resources are excluded from any relicensing of code.
+Original SoniCraft entity meshes and textures have been adapted for 1.12.
+P56 adapts InkySonic Egg Pawn Pick model and skin, SoniCraft language entries and feature settings. HWI, CoroUtil, Carry On and TechGuns are optional integrations and are not bundled.

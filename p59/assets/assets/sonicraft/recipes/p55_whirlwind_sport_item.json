@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": [" M ", "ICI", "I I"], "key": {"I": {"item": "minecraft:iron_ingot"}, "M": {"item": "minecraft:blaze_powder"}, "C": {"item": "sonicraft:stock_race_car"}}, "result": {"item": "sonicraft:whirlwind_sport_item"}}

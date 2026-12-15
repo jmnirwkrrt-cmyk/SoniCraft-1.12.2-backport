@@ -1,0 +1,31 @@
+structure	original_biomes	key	evidence
+aquatic_ruin_temple	aquatic_ruin_zone	aquatictemple	Правило и шаблон
+big_arms_arena	launch_base_zone	bigarms	Правило и шаблон
+blue_spheres_track	blue_sphere_zone		Нет исходного биома
+casino_night_city	casino_night_zone	casino	Пул шаблонов
+chao_garden	angel_island_jungle, emerald_hill_zone, green_hill_zone, marble_garden_zone, mushroom_hill_zone	chaogarden	Правило и шаблон
+chemical_plant_city	chemical_plant_zone	chemical	Пул шаблонов
+chemical_plant_mega_mack_pool	chemical_plant_zone	mackpool	Правило и шаблон
+death_egg_magnet	aquatic_ruin_zone, casino_night_zone, chemical_plant_zone, emerald_hill_zone, green_hill_zone, marble_zone, night_carnival_zone, press_garden_zone, scrap_brain_zone, spring_yard, star_light_zone, studiopolis_zone	magnet	Правило и шаблон
+green_hill_mountain	green_hill_zone	ghmountain	Правило и шаблон
+hidden_palace	lava_reef_zone	hidden	Правило и шаблон
+hill_top_mountain	hill_top_zone	hillmountain	Правило и шаблон
+hydrocity_1	angel_island_jungle	hydrocity	Правило и шаблон
+hydrocity_1_scorched	scorched_angel_island_jungle	hydroscorched	Правило и шаблон
+infinite_boss	null_space	P58Null	Отдельный генератор измерения
+labyrinth_zone	green_hill_zone, marble_zone, spring_yard, star_light_zone	labyrinth	Правило и шаблон
+marble_cave_1	marble_zone		Есть отдельный генератор MarbleDungeonWorldgen. Точное совпадение не проверено
+mirage_saloon_bar	mirage_saloon_zone	miragebar	Правило и шаблон
+mystic_cave_bridge	hill_top_zone	mysticbridge	Правило и шаблон
+night_carnival_city	night_carnival_zone	night	Пул шаблонов
+null_space_floor	null_space	P58Null	Отдельный генератор измерения
+ocean_palace	seaside_hill_zone	oceanpalace	Правило и шаблон
+oil_ocean_city	oil_ocean_zone	oilocean	Пул шаблонов
+press_garden_factory	press_garden_zone	press	Пул шаблонов
+scrap_brain_factory	scrap_brain_zone	scrap	Пул шаблонов
+seaside_hill_lake	seaside_hill_zone	seasidelake	Правило и шаблон
+special_stage_dungeon	secret_zone		Нет исходного биома
+spring_yard_city	spring_yard	spring	Пул шаблонов
+star_light_city	star_light_zone	starlight	Пул шаблонов
+studiopolis_city	studiopolis_zone	studiopolis	Пул шаблонов
+tails_lab	emerald_hill_zone, green_hill_zone	tailslab	Пул шаблонов

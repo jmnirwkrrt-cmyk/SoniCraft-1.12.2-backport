@@ -1,0 +1,257 @@
+original	category	same_id	boss_bar	match
+tails_flying	CREATURE	0	0	Нет подтверждённого аналога
+flicky	CREATURE	1	0	Совпадает ID
+cucky	CREATURE	1	0	Совпадает ID
+pecky	CREATURE	1	0	Совпадает ID
+picky	AMBIENT	1	0	Совпадает ID
+pocky	CREATURE	1	0	Совпадает ID
+ricky	CREATURE	1	0	Совпадает ID
+rocky	CREATURE	1	0	Совпадает ID
+eggman_boss	MONSTER	1	1	Новый класс P54, адаптированный бой
+caterkiller_head	MONSTER	0	0	Нет подтверждённого аналога
+caterkiller_body	MONSTER	0	0	Нет подтверждённого аналога
+cyclone	CREATURE	0	0	Нет подтверждённого аналога
+tails_cyclone	CREATURE	0	0	Нет подтверждённого аналога
+sonic_ball_form	CREATURE	0	0	Нет подтверждённого аналога
+super_sonic_ball_form	CREATURE	0	0	Нет подтверждённого аналога
+tikal	CREATURE	1	0	Совпадает ID
+hint_orb_entity	CREATURE	0	0	Нет подтверждённого аналога
+black_market_chao	CREATURE	1	0	Совпадает ID
+air_bubble	MONSTER	0	0	Нет подтверждённого аналога
+eggman	MONSTER	1	0	Совпадает ID
+death_egg_robot_damaged	MONSTER	0	0	Нет подтверждённого аналога
+magnet_effect	MONSTER	0	0	Нет подтверждённого аналога
+escaping_eggman	MONSTER	0	0	Нет подтверждённого аналога
+blast_processing_primed	CREATURE	0	0	Нет подтверждённого аналога
+eggman_entity_magnet	MONSTER	0	0	Нет подтверждённого аналога
+cpz_metal_sonic_death_trigger	MONSTER	0	0	Нет подтверждённого аналога
+popcorn	MONSTER	1	0	Совпадает ID
+camera_entity	MONSTER	0	0	Нет подтверждённого аналога
+scrap_brain_eggman	MONSTER	1	0	Совпадает ID
+tails_swipe	CREATURE	0	0	Нет подтверждённого аналога
+orbinaut	CREATURE	1	0	Совпадает ID
+chopper	WATER_CREATURE	0	0	Нет подтверждённого аналога
+cream	CREATURE	1	0	Совпадает ID
+cheese	CREATURE	0	0	Нет подтверждённого аналога
+cheese_entity_magnet	MONSTER	0	0	Нет подтверждённого аналога
+ring_spawner_outline	MONSTER	0	0	Нет подтверждённого аналога
+ice_bomba	CREATURE	1	0	Совпадает ID
+ice_bomba_no_bomb	CREATURE	1	0	Совпадает ID
+speed_star	MONSTER	0	0	Нет подтверждённого аналога
+blank_race_car	MONSTER	0	0	Нет подтверждённого аналога
+royal_chariot	MONSTER	0	0	Нет подтверждённого аналога
+blaze_the_cat	CREATURE	1	0	Совпадает ID
+whirlwind_sport	MONSTER	0	0	Нет подтверждённого аналога
+dark_reaper	MONSTER	0	0	Нет подтверждённого аналога
+pink_cabriolet	MONSTER	0	0	Нет подтверждённого аналога
+lip_spyder	MONSTER	0	0	Нет подтверждённого аналога
+land_breaker	MONSTER	0	0	Нет подтверждённого аналога
+egg_pawn	CREATURE	1	0	Совпадает ID
+orbinaut_mk_ii	CREATURE	1	0	Совпадает ID
+star_pointer	CREATURE	1	0	Совпадает ID
+rhinobot	CREATURE	1	0	Совпадает ID
+eggrobo	CREATURE	1	0	Совпадает ID
+mecha_sonic	MONSTER	1	1	Новый класс P54, адаптированный бой
+mecha_sonic_ball_form	CREATURE	0	0	Нет подтверждённого аналога
+super_mecha_sonic	MONSTER	1	1	Новый класс P54, адаптированный бой
+mecha_sonic_ring	MONSTER	0	0	Нет подтверждённого аналога
+flapper	CREATURE	1	0	Совпадает ID
+super_tails	CREATURE	0	0	Нет подтверждённого аналога
+super_knuckles	CREATURE	0	0	Нет подтверждённого аналога
+burning_blaze	CREATURE	0	0	Нет подтверждённого аналога
+egg_wrecker_boss	MONSTER	0	1	Адаптация egg_wrecker
+egg_drillster_boss	MONSTER	1	1	Новый класс P54, адаптированный бой
+big_arms_boss	MONSTER	0	1	Адаптация big_arms
+eggmobile	MONSTER	1	0	Совпадает ID
+egg_wrecker	MONSTER	1	0	Совпадает ID
+egg_spiker	MONSTER	1	0	Совпадает ID
+egg_drillster	MONSTER	0	0	Нет подтверждённого аналога
+big_arms	MONSTER	1	0	Совпадает ID
+clamer	CREATURE	1	0	Совпадает ID
+marble_fireball	MONSTER	0	0	Нет подтверждённого аналога
+hero_character_spawner	CREATURE	0	0	Нет подтверждённого аналога
+replica_chaos	MONSTER	1	0	Совпадает ID
+sonic	MONSTER	1	0	Совпадает ID
+chaos_zero	MONSTER	1	0	Совпадает ID
+froggy	MONSTER	1	0	Совпадает ID
+big_the_cat	MONSTER	1	0	Совпадает ID
+caterkiller	CREATURE	1	0	Совпадает ID
+buzz_bomber	CREATURE	1	0	Совпадает ID
+splats	CREATURE	1	0	Совпадает ID
+iwamodoki	CREATURE	1	0	Совпадает ID
+roller	CREATURE	1	0	Совпадает ID
+burrobot	CREATURE	1	0	Совпадает ID
+ball_hog	CREATURE	1	0	Совпадает ID
+ball_hog_bomb_entity	CREATURE	0	0	Нет подтверждённого аналога
+sonic_player_model	MONSTER	0	0	Нет подтверждённого аналога
+iblis_biter	AMBIENT	1	0	Совпадает ID
+iblis_taker	AMBIENT	1	0	Совпадает ID
+iblis_worm	AMBIENT	1	0	Совпадает ID
+werehog	MONSTER	0	0	Нет подтверждённого аналога
+tails	AMBIENT	1	0	Совпадает ID
+avatar_player	MONSTER	0	0	Нет подтверждённого аналога
+vision_target	MONSTER	0	0	Нет подтверждённого аналога
+knuckles	CREATURE	1	0	Совпадает ID
+super_sonic	CREATURE	0	0	Нет подтверждённого аналога
+hyper_sonic	CREATURE	0	0	Нет подтверждённого аналога
+amy_rose	CREATURE	1	0	Совпадает ID
+emerald_power_pickaxe	MONSTER	0	0	Нет подтверждённого аналога
+omega	MONSTER	1	0	Совпадает ID
+shadow	CREATURE	1	0	Совпадает ID
+mephiles	MONSTER	1	1	Новый класс P54, адаптированный бой
+mephiles_minion	MONSTER	1	0	Совпадает ID
+mephiles_disguise	MONSTER	1	0	Совпадает ID
+replica_shadow	CREATURE	1	0	Совпадает ID
+silver	MONSTER	1	0	Совпадает ID
+pk_wooden_container	MONSTER	0	0	Нет подтверждённого аналога
+pk_steel_container	MONSTER	0	0	Нет подтверждённого аналога
+pk_explosive_crate	MONSTER	0	0	Нет подтверждённого аналога
+pk_blue_crate	MONSTER	0	0	Нет подтверждённого аналога
+super_shadow	CREATURE	0	0	Нет подтверждённого аналога
+badnik_blaster_controller_projectile	MISC	0	0	Нет подтверждённого аналога
+cyclone_turret_projectile	MISC	0	0	Нет подтверждённого аналога
+totem_of_guidance_projectile	MISC	1	0	Совпадает ID
+infinite_blaster_controller_projectile	MISC	0	0	Нет подтверждённого аналога
+egg_gun_projectile	MISC	0	0	Нет подтверждённого аналога
+eggrobo_gun_projectile	MISC	0	0	Нет подтверждённого аналога
+mecha_sonic_projectiles_projectile	MISC	0	0	Нет подтверждённого аналога
+super_flicky_projectile	MISC	0	0	Нет подтверждённого аналога
+death_egg_robot_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+clamer_spikeball_projectile	MISC	1	0	Совпадает ID
+ball_hog_bomb_projectile	MISC	0	0	Нет подтверждённого аналога
+iblis_spikeball_projectile	MISC	0	0	Нет подтверждённого аналога
+omega_bullet_projectile	MISC	0	0	Нет подтверждённого аналога
+mephiles_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+scepter_of_darkness_projectile	MISC	0	0	Нет подтверждённого аналога
+pk_wooden_container_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+psychic_knife_projectile	MISC	0	0	Нет подтверждённого аналога
+pk_steel_container_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+pk_explosive_crate_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+pk_blue_crate_projectile_projectile	MISC	0	0	Нет подтверждённого аналога
+silver_sonic	MONSTER	1	1	Совпадает ID
+silver_sonic_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+death_egg_robot_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+big_arms_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+metal_sonic_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+orca	WATER_CREATURE	1	0	Совпадает ID
+bobsled_entity	MONSTER	0	0	Нет подтверждённого аналога
+omochao_entity	CREATURE	1	0	Совпадает ID
+espio	MONSTER	1	0	Совпадает ID
+shuriken_star_projectile	MISC	0	0	Нет подтверждённого аналога
+charmy	MONSTER	1	0	Совпадает ID
+vector	MONSTER	1	0	Совпадает ID
+gum_bubble_trigger	MISC	0	0	Нет подтверждённого аналога
+neo_metal_sonic	MONSTER	1	1	Новый класс P54, адаптированный бой
+neo_metal_sonic_transform	MONSTER	0	0	Нет подтверждённого аналога
+metal_overlord	MONSTER	1	1	Новый класс P54, адаптированный бой
+metal_slime_block_flying	MONSTER	0	0	Нет подтверждённого аналога
+metal_overlord_claw_missile_projectile	MISC	0	0	Нет подтверждённого аналога
+metal_overlord_spine_missile_projectile	MISC	0	0	Нет подтверждённого аналога
+metal_overlord_fire_projectile	MISC	0	0	Нет подтверждённого аналога
+metal_overlord_defeated	MONSTER	0	0	Нет подтверждённого аналога
+metal_overlord_claw_missile_entity	MONSTER	0	0	Нет подтверждённого аналога
+metal_overlord_spine_missile_entity	MONSTER	0	0	Нет подтверждённого аналога
+metal_overlord_crystal_cage	MONSTER	0	0	Нет подтверждённого аналога
+gohla	CREATURE	1	0	Совпадает ID
+buzzer	CREATURE	1	0	Совпадает ID
+rexon	MONSTER	1	0	Совпадает ID
+rexon_head	MONSTER	0	0	Нет подтверждённого аналога
+coconuts	CREATURE	1	0	Совпадает ID
+badnik_coconut_projectile	MISC	0	0	Нет подтверждённого аналога
+spiny	CREATURE	1	0	Совпадает ID
+grabber	MONSTER	1	0	Совпадает ID
+grounder	CREATURE	1	0	Совпадает ID
+player_teleporter_point_b_entity	MONSTER	1	0	Совпадает ID
+egg_crusher_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+egg_crusher	MONSTER	1	1	Адаптация с отдельными поршнями
+egg_crusher_piston	MONSTER	1	0	Совпадает ID
+egg_crusher_bulb_entity	MONSTER	0	0	Нет подтверждённого аналога
+egg_crusher_bulb_energy_orb_projectile	MISC	0	0	Нет подтверждённого аналога
+egg_crusher_bulb_energy_orb_entity	MONSTER	0	0	Нет подтверждённого аналога
+newtron_blue	CREATURE	1	0	Совпадает ID
+newtron_green	CREATURE	1	0	Совпадает ID
+rexon_bullet_projectile	MISC	0	0	Нет подтверждённого аналога
+crabmeat	CREATURE	1	0	Совпадает ID
+crabmeat_bullet_projectile	MISC	0	0	Нет подтверждённого аналога
+splats_classic	CREATURE	1	0	Совпадает ID
+motobug	CREATURE	1	0	Совпадает ID
+motobug_pet	CREATURE	1	0	Совпадает ID
+buzz_bomber_pet	CREATURE	1	0	Совпадает ID
+crabmeat_pet	CREATURE	1	0	Совпадает ID
+newtron_pet	CREATURE	1	0	Совпадает ID
+splats_pet	CREATURE	1	0	Совпадает ID
+caterkiller_pet	CREATURE	1	0	Совпадает ID
+batbrain	CREATURE	1	0	Совпадает ID
+spikes_badnik	CREATURE	1	0	Совпадает ID
+orbinaut_unidasu	CREATURE	0	0	Нет подтверждённого аналога
+jaws_badnik	WATER_CREATURE	1	0	Совпадает ID
+unidasu_spikeball_projectile	MISC	0	0	Нет подтверждённого аналога
+player_proximity_sensor_entity	MONSTER	0	0	Нет подтверждённого аналога
+labyrinth_gargoyle_entity	MONSTER	0	0	Нет подтверждённого аналога
+labyrinth_gargoyle_fireball_projectile	MISC	0	0	Нет подтверждённого аналога
+marble_crusher_cylinder_entity	MONSTER	0	0	Нет подтверждённого аналога
+scrap_brain_crusher_cylinder_entity	MONSTER	0	0	Нет подтверждённого аналога
+escher_bird	AMBIENT	0	0	Нет подтверждённого аналога
+escher_fish	AMBIENT	0	0	Нет подтверждённого аналога
+bomb_badnik	CREATURE	1	0	Совпадает ID
+octus	CREATURE	1	0	Совпадает ID
+aquis	CREATURE	1	0	Совпадает ID
+mirage_saloon_bar_stool_seat	MONSTER	0	0	Нет подтверждённого аналога
+bumpalo	CREATURE	1	0	Совпадает ID
+roller_mk_ii	CREATURE	1	0	Совпадает ID
+rattlekiller	CREATURE	1	0	Совпадает ID
+crawlton	CREATURE	1	0	Совпадает ID
+flasher	CREATURE	1	0	Совпадает ID
+crawl_badnik	CREATURE	1	0	Совпадает ID
+infinite	MONSTER	1	1	Адаптация infinite_boss
+tubinaut	CREATURE	1	0	Совпадает ID
+hornet_van	MONSTER	1	0	Совпадает ID
+weather_globe_sensor_entity	MONSTER	0	0	Нет подтверждённого аналога
+weather_globe_tv_screen_entity	MONSTER	0	0	Нет подтверждённого аналога
+eggman_boss_damaged	MONSTER	0	0	Нет подтверждённого аналога
+weather_globe_boss	MONSTER	0	1	Адаптация weather_globe
+weather_globe_effect_spawn	MONSTER	0	0	Нет подтверждённого аналога
+studiopolis_egg_tv_poster_flying	MONSTER	0	0	Нет подтверждённого аналога
+blue_booster	MONSTER	0	0	Нет подтверждённого аналога
+item_capsule_blaster_projectile	MISC	0	0	Нет подтверждённого аналога
+studiopolis_tv_antennae_entity	MONSTER	0	0	Нет подтверждённого аналога
+mic_drop	CREATURE	1	0	Совпадает ID
+shutterbug	CREATURE	1	0	Совпадает ID
+shutterbug_flash_trigger	MISC	0	0	Нет подтверждённого аналога
+canister	CREATURE	1	0	Совпадает ID
+canister_film_reel_projectile	MISC	0	0	Нет подтверждённого аналога
+weather_globe_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+weather_globe_rain_cloud	MONSTER	0	0	Нет подтверждённого аналога
+weather_globe_lightning	MONSTER	0	0	Нет подтверждённого аналога
+blue_blobs	MONSTER	0	0	Нет подтверждённого аналога
+egg_poison_mega_mack	MONSTER	0	0	Нет подтверждённого аналога
+egg_poison_boss	MONSTER	0	1	Адаптация egg_poison
+egg_poison_projectile	MISC	0	0	Нет подтверждённого аналога
+egg_poison_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+tornado	MONSTER	1	0	Совпадает ID
+wingtail	MONSTER	1	0	Совпадает ID
+booster_engine_projectile	MISC	0	0	Нет подтверждённого аналога
+egg_spiker_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+eggman_bomb	MONSTER	0	0	Нет подтверждённого аналога
+star_light_fan_entity	MONSTER	0	0	Нет подтверждённого аналога
+death_egg_robot	MONSTER	1	1	Совпадает ID
+death_egg_robot_player	MONSTER	0	0	Нет подтверждённого аналога
+death_egg_robot_bomb	MONSTER	0	0	Нет подтверждённого аналога
+air_bubble_spawner_entity	MONSTER	0	0	Нет подтверждённого аналога
+chao	MONSTER	0	0	Нет подтверждённого аналога
+capsule_core_entity	MONSTER	0	0	Нет подтверждённого аналога
+rouge	CREATURE	1	0	Совпадает ID
+metal_sonic	MONSTER	1	1	Адаптация metal_sonic_boss
+spinning_chaos_emeralds	MONSTER	0	0	Нет подтверждённого аналога
+spinning_super_emeralds	MONSTER	0	0	Нет подтверждённого аналога
+replica_metal_sonic	MONSTER	1	0	Совпадает ID
+night_carnival_switch_entity	MONSTER	0	0	Нет подтверждённого аналога
+egg_pawn_bunny	CREATURE	1	0	Совпадает ID
+battle_flapper	CREATURE	1	0	Совпадает ID
+juggle_saw	CREATURE	1	0	Совпадает ID
+woodrow	CREATURE	1	0	Совпадает ID
+shiversaw_spawnpoint	MONSTER	0	0	Нет подтверждённого аналога
+shiversaw	MONSTER	1	1	Совпадает ID
+asteron_platform	MONSTER	0	0	Нет подтверждённого аналога
+press_garden_wood_chipper_entity	MONSTER	0	0	Нет подтверждённого аналога
+woodrow_bomb	MONSTER	0	0	Нет подтверждённого аналога

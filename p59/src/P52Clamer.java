@@ -1,0 +1,56 @@
+package org.sonicraft.backport;
+import net.minecraft.client.model.*;
+import net.minecraft.entity.Entity;
+public final class P52Clamer extends ModelBase {
+ private final ModelRenderer jaw,bone,bb_main;
+ public P52Clamer(){
+ textureWidth=64; textureHeight=64;
+jaw=new ModelRenderer(this);
+jaw.setTextureOffset(0,0);
+jaw.addBox(-6.0f,-5.0f,-12.0f,12,5,12,0f);
+jaw.setRotationPoint(0f,20.0f,6.0f);
+jaw.rotateAngleX=-0.3491f;
+jaw.rotateAngleY=0f;
+jaw.rotateAngleZ=0f;
+bone=new ModelRenderer(this);
+bone.setRotationPoint(1.85f,20.0f,-1.5f);
+ModelRenderer eyeR=new ModelRenderer(this);
+bone.addChild(eyeR);
+eyeR.setRotationPoint(-1.6571f,0f,-0.713f);
+ModelRenderer cube_r1=new ModelRenderer(this);
+eyeR.addChild(cube_r1);
+cube_r1.setTextureOffset(0,0);
+cube_r1.addBox(-1.5f,-1.5f,-1.5f,3,3,3,0f);
+cube_r1.setRotationPoint(0f,-1.5f,0f);
+cube_r1.rotateAngleX=0f;
+cube_r1.rotateAngleY=-0.3927f;
+cube_r1.rotateAngleZ=0f;
+ModelRenderer eyeL=new ModelRenderer(this);
+bone.addChild(eyeL);
+eyeL.setRotationPoint(1.5929f,0f,0.637f);
+ModelRenderer cube_r2=new ModelRenderer(this);
+eyeL.addChild(cube_r2);
+cube_r2.setTextureOffset(0,0);
+cube_r2.addBox(-1.5f,-1.5f,-1.5f,3,3,3,0f);
+cube_r2.setRotationPoint(0f,-1.5f,0f);
+cube_r2.rotateAngleX=0f;
+cube_r2.rotateAngleY=-0.3927f;
+cube_r2.rotateAngleZ=0f;
+bb_main=new ModelRenderer(this);
+bb_main.setTextureOffset(0,18);
+bb_main.addBox(-6.0f,-4.0f,-6.0f,12,4,12,0f);
+bb_main.setRotationPoint(0f,24.0f,0f);
+ModelRenderer cube_r3=new ModelRenderer(this);
+bb_main.addChild(cube_r3);
+cube_r3.setTextureOffset(0,34);
+cube_r3.addBox(-1.5f,-1.5f,-6.5f,3,3,11,0.25f);
+cube_r3.setRotationPoint(-3.5f,-5.75f,-0.5f);
+cube_r3.rotateAngleX=-0.0436f;
+cube_r3.rotateAngleY=0f;
+cube_r3.rotateAngleZ=0f;
+ } public void render(Entity e,float a,float b,float t,float yaw,float pitch,float scale){
+jaw.rotateAngleX=-.35f+.25f*(float)Math.sin(t*.15f);
+jaw.render(scale);
+bone.render(scale);
+bb_main.render(scale);
+}}

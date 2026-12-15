@@ -39,8 +39,8 @@ https://enderpreston.wixsite.com/sonicraft
 
 Minecraft, Forge, GeckoLib, Advanced Rocketry and other dependencies retain
 their own licenses. They are not relicensed by this file. Dependency binaries
-are not included in the source package; the SoniCraft P47 baseline is included
-as the input required by the incremental P48 build.
+are not included in the source package; the SoniCraft P48 baseline is included
+as the input required by the incremental P49 build.
 
 ## Русское пояснение
 
@@ -50,3 +50,15 @@ as the input required by the incremental P48 build.
 ограничено некоммерческими целями в соответствии с полным текстом лицензии.
 Права на сторонние материалы остаются у их правообладателей.
 Юридически значимые условия приведены по ссылке на полный текст выше.
+
+## P53–P59
+
+Selected InkySonicRP and InkySonic PLUS resources are covered separately by
+AFL-3.0 as declared in the two input mods. See NOTICE-P59.txt for credits and
+the description of changes. This notice does not relicense third-party work.
+
+Для выбранных ресурсов InkySonicRP и InkySonic PLUS действует отдельная
+лицензия AFL-3.0, указанная в исходных модах. Авторы и изменения перечислены
+в NOTICE-P59.txt.
+
+Sonic Over Villagers and RCST plans retain the rights of their authors. See NOTICE-P59.txt.

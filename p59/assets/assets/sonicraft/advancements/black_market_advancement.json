@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "sonicraft:black_market_sign"
+    },
+    "title": {
+      "translate": "advancements.black_market_advancement.title"
+    },
+    "description": {
+      "translate": "advancements.black_market_advancement.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "black_market_advancement_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  }
+}

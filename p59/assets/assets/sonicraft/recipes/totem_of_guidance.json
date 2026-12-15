@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["aba", "aca", " a "], "key": {"a": {"item": "sonicraft:chaostone"}, "b": {"item": "sonicraft:badnik_scrap"}, "c": {"item": "minecraft:diamond"}}, "result": {"item": "sonicraft:totem_of_guidance"}}

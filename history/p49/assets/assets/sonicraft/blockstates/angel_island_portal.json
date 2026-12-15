@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "sonicraft:angel_island_portal_ew"
+    },
+    "axis=x": {
+      "model": "sonicraft:angel_island_portal_ns"
+    }
+  }
+}

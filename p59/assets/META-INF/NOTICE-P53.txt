@@ -1,0 +1,12 @@
+SoniCraft Legacy P53 for Forge 1.12.2
+Derived from SoniCraft 1.10.1 by EnderPreston, CC BY-NC 3.0.
+https://creativecommons.org/licenses/by-nc/3.0/
+
+Selected models, animations, textures, block designs and structures adapted from
+InkySonic PLUS 2.3.0 (InkyLilly, MCreator) and InkySonicRP 1.4.0
+(authors field "me, MCreator"). Both input JARs declare AFL-3.0.
+https://opensource.org/license/afl-3-0
+Changes include 1.12 geometry conversion, animation channel cleanup,
+new AI, biome integration and substitution of incompatible blocks.
+These resources remain subject to their own licenses. No endorsement implied.
+Sonic the Hedgehog and associated characters belong to their respective owners.

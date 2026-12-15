@@ -1,0 +1,57 @@
+id	original_biomes	zones_in_port	same_id
+aquis	sonicraft:oil_ocean_zone	oil_ocean_zone	1
+ball_hog	sonicraft:scrap_brain_zone	scrap_brain_zone	1
+battle_flapper	sonicraft:night_carnival_zone	night_carnival_zone	1
+bomb_badnik	sonicraft:scrap_brain_zone,sonicraft:star_light_zone	scrap_brain_zone,star_light_zone	1
+bumpalo	sonicraft:mirage_saloon_zone	mirage_saloon_zone	1
+buzz_bomber	sonicraft:green_hill_zone,sonicraft:marble_zone,sonicraft:spring_yard	green_hill_zone,marble_zone,spring_yard	1
+buzzer	sonicraft:emerald_hill_zone	emerald_hill_zone	1
+canister	sonicraft:studiopolis_zone	studiopolis_zone	1
+caterkiller	sonicraft:marble_zone,sonicraft:scrap_brain_zone	marble_zone,scrap_brain_zone	1
+chopper	sonicraft:test_zone		1
+clamer	sonicraft:test_zone		1
+coconuts	sonicraft:emerald_hill_zone	emerald_hill_zone	1
+crabmeat	sonicraft:green_hill_zone	green_hill_zone	1
+crawl_badnik	sonicraft:casino_night_zone	casino_night_zone	1
+crawlton	sonicraft:hill_top_zone	hill_top_zone	1
+cucky	sonicraft:test_zone		1
+egg_pawn	sonicraft:test_zone		1
+egg_pawn_bunny	sonicraft:night_carnival_zone	night_carnival_zone	1
+eggrobo	sonicraft:test_zone		1
+escher_bird	sonicraft:secret_zone		1
+escher_fish	sonicraft:secret_zone		1
+flapper	sonicraft:test_zone		1
+flasher	sonicraft:hill_top_zone	hill_top_zone	1
+flicky	sonicraft:test_zone		1
+gohla	sonicraft:hill_top_zone	hill_top_zone	1
+grounder	sonicraft:aquatic_ruin_zone	aquatic_ruin_zone	1
+iblis_biter	sonicraft:crisis_city_zone		1
+iblis_taker	sonicraft:crisis_city_zone		1
+iblis_worm	sonicraft:crisis_city_zone		1
+ice_bomba	sonicraft:test_zone,sonicraft:press_garden_zone	press_garden_zone	1
+iwamodoki	sonicraft:test_zone		1
+juggle_saw	sonicraft:press_garden_zone	press_garden_zone	1
+motobug	sonicraft:green_hill_zone	green_hill_zone	1
+newtron_blue	sonicraft:green_hill_zone	green_hill_zone	1
+newtron_green	sonicraft:green_hill_zone	green_hill_zone	1
+octus	sonicraft:oil_ocean_zone	oil_ocean_zone	1
+orbinaut	sonicraft:test_zone		1
+orbinaut_mk_ii	sonicraft:test_zone		1
+orbinaut_unidasu	sonicraft:test_zone		1
+orca	sonicraft:seaside_hill_zone	seaside_hill_zone	1
+pecky	sonicraft:test_zone		1
+picky	sonicraft:test_zone		1
+pocky	sonicraft:test_zone		1
+rattlekiller	sonicraft:mirage_saloon_zone	mirage_saloon_zone	1
+rhinobot	sonicraft:test_zone		1
+ricky	sonicraft:test_zone		1
+rocky	sonicraft:test_zone		1
+roller	sonicraft:spring_yard	spring_yard	1
+roller_mk_ii	sonicraft:mirage_saloon_zone	mirage_saloon_zone	1
+shutterbug	sonicraft:studiopolis_zone	studiopolis_zone	1
+spikes_badnik	sonicraft:marble_zone,sonicraft:spring_yard	marble_zone,spring_yard	1
+spiny	sonicraft:chemical_plant_zone	chemical_plant_zone	1
+splats	sonicraft:test_zone		1
+splats_classic	sonicraft:green_hill_zone	green_hill_zone	1
+star_pointer	sonicraft:test_zone		1
+tubinaut	sonicraft:studiopolis_zone	studiopolis_zone	1
